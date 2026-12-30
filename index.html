@@ -1,1 +1,170 @@
 
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+        }
+
+        header {
+            padding: 24px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-right: 16px;
+        }
+
+        .hero {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 56px);
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            color: #94a3b8;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 28px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card p {
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <strong>MY WEBSITE</strong>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to my website.</h1>
+
+    <p>
+        Technology, knowledge, ideas and digital products.
+        <br>
+        Explore. Learn. Create.
+    </p>
+
+    <a class="button" href="#explore">
+        Explore now
+    </a>
+</section>
+
+<section class="container" id="explore">
+
+    <h2>Explore</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>Online Tools</h2>
+            <p>Các công cụ trực tuyến hữu ích.</p>
+        </div>
+
+        <div class="card">
+            <h2>Blog</h2>
+            <p>Chia sẻ kiến thức và kinh nghiệm.</p>
+        </div>
+
+        <div class="card">
+            <h2>Projects</h2>
+            <p>Các dự án và sản phẩm cá nhân.</p>
+        </div>
+
+        <div class="card">
+            <h2>Business</h2>
+            <p>Khám phá những ý tưởng kinh doanh.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container" id="about">
+    <h2>About me</h2>
+
+    <p>
+        Đây là website cá nhân của tôi.
+        Nơi chia sẻ kiến thức, công nghệ
+        và phát triển những ý tưởng mới.
+    </p>
+</section>
+
+<footer>
+    &copy; 2027 My Personal Website
+</footer>
+
+</body>
+</html>
